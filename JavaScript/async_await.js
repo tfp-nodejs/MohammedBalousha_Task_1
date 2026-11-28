@@ -1,4 +1,4 @@
-import { customFilter } from "./utils.js";
+import { customFilter, customMap, customReduce } from "./utils.js";
 async function fetchPost() {
       
   try {
@@ -17,3 +17,8 @@ async function fetchPost() {
   }
 }
 fetchPost();
+
+console.log(customMap([2, 4, 6], number => number * 2));
+console.log(
+    customReduce([5, 10, 15], (acc, item) => acc + item, 0)
+);
